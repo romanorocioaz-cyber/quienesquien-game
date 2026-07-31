@@ -1,0 +1,119 @@
+.card {
+  display: grid;
+  overflow: hidden;
+  grid-template-columns: minmax(18rem, 0.95fr) minmax(22rem, 1.05fr);
+  border: 5px solid var(--color-border);
+  border-radius: 1.75rem;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.imageFrame {
+  display: grid;
+  min-height: 30rem;
+  place-items: center;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border-right: 4px solid var(--color-border);
+  background-color: var(--color-surface-soft);
+  background-image: radial-gradient(rgb(179 71 0 / 20%) 0.8px, transparent 0.8px);
+  background-size: 20px 20px;
+}
+
+.imageFrame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 25rem;
+  border: 3px solid var(--color-border-soft);
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 6px 0 #c7a98a;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.prompt {
+  width: fit-content;
+  margin: 0 0 0.75rem;
+  padding: 0.45rem 0.7rem;
+  border: 2px solid #81b884;
+  border-radius: 0.5rem;
+  color: #245d2b;
+  background: #d8efd8;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.content h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 400;
+  letter-spacing: 0.035em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.options {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.options legend {
+  margin-bottom: 0.75rem;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.answerStatus {
+  min-height: 1.25rem;
+  margin: 1rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+@media (max-width: 48rem) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .imageFrame {
+    min-height: auto;
+    padding: 1.25rem;
+    border-right: 0;
+    border-bottom: 4px solid var(--color-border);
+  }
+
+  .imageFrame img {
+    max-height: 18rem;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 34rem) {
+  .card {
+    border-width: 4px;
+    border-radius: 1.25rem;
+  }
+
+  .content {
+    padding: 1.25rem;
+  }
+}
+

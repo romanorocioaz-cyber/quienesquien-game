@@ -49,7 +49,7 @@
   transition: width 220ms ease;
 }
 
-@media (min-width: 55rem) and (max-height: 52rem) {
+@media (min-width: 55rem) and (max-height: 60rem) {
   .progress {
     padding: 0.65rem 0.9rem;
     border-width: 3px;

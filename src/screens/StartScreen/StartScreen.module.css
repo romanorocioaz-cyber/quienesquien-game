@@ -354,7 +354,7 @@
   text-transform: uppercase;
 }
 
-@media (min-width: 55rem) and (max-height: 52rem) {
+@media (min-width: 55rem) and (max-height: 60rem) {
   .hero {
     width: min(100% - 3rem, 70rem);
     grid-template-columns: minmax(0, 1fr) minmax(21rem, 0.9fr);

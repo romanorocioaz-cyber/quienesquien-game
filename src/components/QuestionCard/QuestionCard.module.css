@@ -88,7 +88,7 @@
   line-height: 1.45;
 }
 
-@media (min-width: 55rem) and (max-height: 52rem) {
+@media (min-width: 55rem) and (max-height: 60rem) {
   .card {
     grid-template-columns: minmax(15rem, 0.9fr) minmax(20rem, 1.1fr);
     border-width: 4px;

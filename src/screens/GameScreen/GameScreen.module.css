@@ -20,7 +20,7 @@
   box-shadow: 0 5px 0 var(--color-primary-dark);
 }
 
-@media (min-width: 55rem) and (max-height: 52rem) {
+@media (min-width: 55rem) and (max-height: 60rem) {
   .main {
     width: min(100% - 3rem, 70rem);
     gap: 1rem;

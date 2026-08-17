@@ -106,7 +106,7 @@
   white-space: nowrap;
 }
 
-@media (min-width: 55rem) and (max-height: 52rem) {
+@media (min-width: 55rem) and (max-height: 60rem) {
   .option {
     min-height: 3.25rem;
     grid-template-columns: 2rem 1fr 1.25rem;

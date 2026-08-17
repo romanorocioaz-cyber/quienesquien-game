@@ -236,7 +236,7 @@
   transform: rotate(45deg);
 }
 
-@media (min-width: 55rem) and (max-height: 52rem) {
+@media (min-width: 55rem) and (max-height: 60rem) {
   .main {
     min-height: calc(100vh - 3.75rem);
     padding: 1.25rem 1.5rem 2rem;

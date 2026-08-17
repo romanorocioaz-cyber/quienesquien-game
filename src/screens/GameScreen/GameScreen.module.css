@@ -20,6 +20,20 @@
   box-shadow: 0 5px 0 var(--color-primary-dark);
 }
 
+@media (min-width: 55rem) and (max-height: 52rem) {
+  .main {
+    width: min(100% - 3rem, 70rem);
+    gap: 1rem;
+    padding-block: 1rem 2rem;
+  }
+
+  .nextAction {
+    padding: 0.65rem;
+    border-width: 3px;
+    box-shadow: 0 4px 0 var(--color-primary-dark);
+  }
+}
+
 @media (max-width: 34rem) {
   .main {
     width: min(100% - 2rem, 74rem);

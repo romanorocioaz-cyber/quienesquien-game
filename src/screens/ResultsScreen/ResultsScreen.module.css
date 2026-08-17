@@ -236,6 +236,68 @@
   transform: rotate(45deg);
 }
 
+@media (min-width: 55rem) and (max-height: 52rem) {
+  .main {
+    min-height: calc(100vh - 3.75rem);
+    padding: 1.25rem 1.5rem 2rem;
+  }
+
+  .card {
+    width: min(100%, 36rem);
+    padding: 1.5rem 2rem;
+    border-width: 4px;
+    border-radius: 1.5rem;
+  }
+
+  .card h1 {
+    font-size: clamp(2.25rem, 5vw, 3rem);
+  }
+
+  .score {
+    width: 8rem;
+    height: 8rem;
+    margin: 1rem auto;
+    box-shadow: 0 5px 0 var(--color-primary-dark);
+  }
+
+  .score > div {
+    width: 6rem;
+    height: 6rem;
+  }
+
+  .score strong {
+    font-size: 2.5rem;
+  }
+
+  .summary {
+    gap: 0.75rem;
+  }
+
+  .summary > div {
+    padding: 0.7rem 0.9rem;
+    border-width: 2px;
+  }
+
+  .summary dd {
+    font-size: 1.4rem;
+  }
+
+  .message {
+    margin: 1rem auto;
+    padding: 0.75rem;
+  }
+
+  .message h2 {
+    font-size: 1.35rem;
+  }
+
+  .message p {
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+}
+
 @media (max-width: 34rem) {
   .main {
     align-items: start;

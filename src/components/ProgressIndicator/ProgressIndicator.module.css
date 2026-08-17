@@ -49,3 +49,22 @@
   transition: width 220ms ease;
 }
 
+@media (min-width: 55rem) and (max-height: 52rem) {
+  .progress {
+    padding: 0.65rem 0.9rem;
+    border-width: 3px;
+    box-shadow: 0 3px 0 var(--color-primary-dark);
+  }
+
+  .labels {
+    margin-bottom: 0.4rem;
+  }
+
+  .labels strong {
+    font-size: 1rem;
+  }
+
+  .track {
+    height: 0.65rem;
+  }
+}

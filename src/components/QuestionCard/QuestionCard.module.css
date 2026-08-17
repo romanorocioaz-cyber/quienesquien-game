@@ -88,6 +88,51 @@
   line-height: 1.45;
 }
 
+@media (min-width: 55rem) and (max-height: 52rem) {
+  .card {
+    grid-template-columns: minmax(15rem, 0.9fr) minmax(20rem, 1.1fr);
+    border-width: 4px;
+    border-radius: 1.4rem;
+  }
+
+  .imageFrame {
+    min-height: 24rem;
+    padding: 1.5rem;
+    border-right-width: 3px;
+  }
+
+  .imageFrame img {
+    max-height: 19rem;
+  }
+
+  .content {
+    padding: 1.5rem 2rem;
+  }
+
+  .prompt {
+    margin-bottom: 0.5rem;
+    padding: 0.35rem 0.6rem;
+    font-size: 0.65rem;
+  }
+
+  .content h1 {
+    font-size: clamp(1.9rem, 3vw, 2.35rem);
+  }
+
+  .options {
+    gap: 0.7rem;
+    margin-top: 1.25rem;
+  }
+
+  .options legend {
+    margin-bottom: 0.5rem;
+  }
+
+  .answerStatus {
+    margin-top: 0.7rem;
+  }
+}
+
 @media (max-width: 48rem) {
   .card {
     grid-template-columns: 1fr;
@@ -116,4 +161,3 @@
     padding: 1.25rem;
   }
 }
-

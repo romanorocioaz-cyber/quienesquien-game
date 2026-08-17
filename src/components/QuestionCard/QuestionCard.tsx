@@ -1,4 +1,4 @@
-import type { RefObject } from "react";
+import type { ReactNode, RefObject } from "react";
 import type { QuestionStatus } from "../../game/gameState";
 import type { Question } from "../../types/question";
 import {
@@ -12,6 +12,7 @@ interface QuestionCardProps {
   questionStatus: QuestionStatus;
   headingRef: RefObject<HTMLHeadingElement | null>;
   onAnswer: (answer: string) => void;
+  feedback?: ReactNode;
 }
 
 export function QuestionCard({
@@ -19,6 +20,7 @@ export function QuestionCard({
   questionStatus,
   headingRef,
   onAnswer,
+  feedback,
 }: QuestionCardProps) {
   const hasAnswered = questionStatus.status === "answered";
   const selectedAnswer = hasAnswered
@@ -39,12 +41,17 @@ export function QuestionCard({
 
   return (
     <article className={styles.card} aria-labelledby="question-title">
-      <div className={styles.imageFrame}>
-        <img src={question.image} alt={question.imageAlt} />
+      <div
+        className={styles.imageFrame}
+        data-content={feedback ? "feedback" : "image"}
+      >
+        {feedback ?? <img src={question.image} alt={question.imageAlt} />}
       </div>
 
       <div className={styles.content}>
-        <p className={styles.prompt}>Observá la imagen</p>
+        <p className={styles.prompt}>
+          {hasAnswered ? "Revisá tu respuesta" : "Observá la imagen"}
+        </p>
         <h1 id="question-title" ref={headingRef} tabIndex={-1}>
           ¿Qué componente es este?
         </h1>

@@ -54,15 +54,16 @@ export function GameScreen({
           questionStatus={gameState.questionStatus}
           headingRef={headingRef}
           onAnswer={onAnswer}
+          feedback={
+            gameState.questionStatus.status === "answered" ? (
+              <FeedbackPanel
+                question={currentQuestion}
+                isCorrect={gameState.questionStatus.isCorrect}
+                panelRef={feedbackRef}
+              />
+            ) : undefined
+          }
         />
-
-        {gameState.questionStatus.status === "answered" ? (
-          <FeedbackPanel
-            question={currentQuestion}
-            isCorrect={gameState.questionStatus.isCorrect}
-            panelRef={feedbackRef}
-          />
-        ) : null}
 
         <div className={styles.nextAction}>
           <PrimaryButton disabled={!hasAnswered} onClick={onNext}>

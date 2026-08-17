@@ -133,6 +133,10 @@
   line-height: 1.55;
 }
 
+.mobileLearningDetails {
+  display: none;
+}
+
 @media (min-width: 55rem) and (max-height: 60rem) {
   .panel {
     padding: 1.25rem 1.5rem;
@@ -169,6 +173,58 @@
   .learningDetails p {
     font-size: 0.75rem;
     line-height: 1.45;
+  }
+}
+
+@media (max-width: 48rem) {
+  .learningDetails {
+    display: none;
+  }
+
+  .mobileLearningDetails {
+    display: grid;
+    gap: 0.65rem;
+    margin-top: 1rem;
+  }
+
+  .mobileLearningDetails details {
+    overflow: hidden;
+    border: 2px solid var(--color-border-soft);
+    border-radius: 0.85rem;
+    background: #fffdf8;
+    box-shadow: 0 3px 0 #c7a98a;
+  }
+
+  .mobileLearningDetails summary {
+    display: flex;
+    min-height: 3.25rem;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.55rem 0.75rem;
+    color: var(--color-text);
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    list-style: none;
+    text-transform: uppercase;
+  }
+
+  .mobileLearningDetails summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobileLearningDetails details[open] summary {
+    border-bottom: 2px solid var(--color-border-soft);
+    background: var(--color-primary-light);
+  }
+
+  .mobileLearningDetails details > p {
+    margin: 0;
+    padding: 0.75rem;
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+    line-height: 1.5;
   }
 }
 

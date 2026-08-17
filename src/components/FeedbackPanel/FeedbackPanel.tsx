@@ -57,7 +57,28 @@ export function FeedbackPanel({
           </div>
         </article>
       </div>
+
+      <div className={styles.mobileLearningDetails}>
+        <details>
+          <summary>
+            <span className={styles.detailIcon} aria-hidden="true">
+              ?
+            </span>
+            <span>¿Para qué sirve y cuándo se usa?</span>
+          </summary>
+          <p>{question.functionality}</p>
+        </details>
+
+        <details>
+          <summary>
+            <span className={styles.detailIcon} aria-hidden="true">
+              ↗
+            </span>
+            <span>Ejemplo de uso</span>
+          </summary>
+          <p>{question.usageExample}</p>
+        </details>
+      </div>
     </section>
   );
 }
-
